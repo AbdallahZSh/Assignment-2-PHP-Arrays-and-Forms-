@@ -274,12 +274,13 @@ if (isset($_GET['edit_id'])) {
 
             <?php if ($edit): ?>
         <!-- to go back at add form -->
-        <a href="index3.php" style="margin-left:10px; color:red;"> Return to Add </a>
+        <a href="index.php" style="margin-left:10px; color:red;"> Return to Add </a>
     <?php endif; ?>
     </form>
 </div>
 </body>
 </html>
+
 
 
 
